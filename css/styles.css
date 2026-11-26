@@ -1,0 +1,54 @@
+#juego table,
+body > table{
+    width: min(90vw, 700px);
+    margin: 0 auto;
+    table-layout: fixed;
+    border-spacing: 8px;
+}
+
+#juego td,
+body > table td{
+    width: 20%;
+    padding: 0;
+}
+
+#juego td img,
+body > table td img{
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+}
+
+#modal{
+    position: fixed;
+    inset: 0;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+#modal .caja{
+    padding: 30px 40px;
+    border-radius: 12px;
+    text-align: center;
+    font-family: sans-serif;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+#modal button{
+    font-size: 18px;
+    padding: 12px 24px;
+    margin: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background: #1976d2;
+    color: #ffffff;
+}
+
+#modal button:hover{
+    background: #115293;
+}
